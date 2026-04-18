@@ -1,0 +1,77 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* BACKGROUND (premium gradient) */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f172a, #1e293b, #0ea5e9);
+  color: white;
+}
+
+/* GLASS BOX */
+.container {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 30px;
+  border-radius: 15px;
+  width: 280px;
+  text-align: center;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 25px rgba(0,0,0,0.4);
+}
+
+/* TITLE */
+.container h2 {
+  margin-bottom: 15px;
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #38bdf8;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  box-shadow: 0 0 15px #38bdf8;
+}
+
+/* MESSAGE */
+#message {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+/* TOGGLE TEXT */
+.toggle {
+  margin-top: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.toggle:hover {
+  color: #38bdf8;
+}
